@@ -1,0 +1,20 @@
+import "./globals.css";
+import Providers from "./providers";
+
+export const metadata = {
+  title: "TradeX",
+  description: "Digital asset exchange",
+  icons: {
+    icon: "/favicon.svg",
+  },
+};
+
+export default function RootLayout({ children }) {
+  return (
+    <html lang="en">
+      <body>
+        <Providers>{children}</Providers>
+      </body>
+    </html>
+  );
+}
