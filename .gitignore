@@ -1,0 +1,39 @@
+# Node.js dependencies
+node_modules/
+
+# Build and test output
+.next/
+dist/
+build/
+coverage/
+out/
+
+# Environment files
+.env*
+
+# Logs and local OS files
+*.log
+.DS_Store
+
+# Python environments and cache files
+.venv/
+venv/
+env/
+ENV/
+.virtualenv/
+.virtualenvs/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Private keys and certificates
+*.pem
+*.key
+*.p8
+*.p12
+*.pfx
+*.crt
+*.cer
+*.der
+*.jks
+*.keystore

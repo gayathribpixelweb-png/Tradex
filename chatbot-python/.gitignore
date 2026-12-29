@@ -1,0 +1,42 @@
+# Environment and secrets
+.env
+.env.*
+*.env
+!.env.example
+
+# Python
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node.js and build outputs
+node_modules/
+.next/
+dist/
+dist-ssr/
+build/
+out/
+coverage/
+
+# IDE and OS files
+.idea/
+.vscode/
+*.suo
+*.sw?
+Thumbs.db
+Desktop.ini
+.Spotlight-V100/
+.Trashes/
+
+# Generated database
+
+# Logs
+*.log
+.DS_Store
+database/chroma_db/

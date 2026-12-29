@@ -1,0 +1,145 @@
+{
+  "guides": [
+    {
+      "guide_id": "dashboard",
+      "title": "Dashboard",
+      "route": "/dashboard",
+      "filename": "dashboard.png",
+      "version": 1,
+      "instructions": [
+        {
+          "instruction": "Refer to this screenshot as a visual reference for the dashboard page."
+        }
+      ]
+    },
+    {
+      "guide_id": "markets",
+      "title": "Markets",
+      "route": "/markets",
+      "filename": "markets.png",
+      "version": 1,
+      "instructions": [
+        {
+          "instruction": "Refer to this screenshot as a visual reference for the markets page."
+        }
+      ]
+    },
+    {
+      "guide_id": "spot-trading",
+      "title": "Spot Trading",
+      "route": "/trade",
+      "filename": "spot-trading.png",
+      "version": 1,
+      "instructions": [
+        {
+          "instruction": "Refer to this screenshot as a visual reference for the spot trading page."
+        }
+      ]
+    },
+    {
+      "guide_id": "wallet",
+      "title": "Wallet",
+      "route": "/wallet",
+      "filename": "wallet.png",
+      "version": 1,
+      "instructions": [
+        {
+          "instruction": "Refer to this screenshot as a visual reference for the wallet page."
+        }
+      ]
+    },
+    {
+      "guide_id": "deposit",
+      "title": "Deposit",
+      "route": "/deposit",
+      "filename": "deposit.png",
+      "version": 1,
+      "instructions": [
+        {
+          "instruction": "Refer to this screenshot as a visual reference for the deposit page."
+        }
+      ]
+    },
+    {
+      "guide_id": "withdrawal",
+      "title": "Withdrawal",
+      "route": "/withdrawal",
+      "filename": "withdrawal.png",
+      "version": 1,
+      "instructions": [
+        {
+          "instruction": "Refer to this screenshot as a visual reference for the withdrawal page."
+        }
+      ]
+    },
+    {
+      "guide_id": "kyc",
+      "title": "KYC",
+      "route": "/kyc",
+      "filename": "kyc.png",
+      "version": 1,
+      "instructions": [
+        {
+          "instruction": "Refer to this screenshot as a visual reference for the KYC page."
+        }
+      ]
+    },
+    {
+      "guide_id": "orders",
+      "title": "Orders",
+      "route": "/orders",
+      "filename": "orders.png",
+      "version": 1,
+      "instructions": [
+        {
+          "instruction": "Refer to this screenshot as a visual reference for the orders page."
+        }
+      ]
+    },
+    {
+      "guide_id": "profile",
+      "title": "Profile",
+      "route": "/profile",
+      "filename": "profile.png",
+      "version": 1,
+      "instructions": [
+        {
+          "instruction": "Refer to this screenshot as a visual reference for the profile page."
+        }
+      ]
+    },
+    {
+      "guide_id": "register",
+      "title": "Register",
+      "route": "/register",
+      "filename": "register.png",
+      "version": 1,
+      "instructions": [
+        {
+          "instruction": "On the Register page, enter your first name, last name, email address, username, password, and password confirmation. The page requires passwords to be at least 12 characters."
+        },
+        {
+          "instruction": "Select Send Verification Code and enter the OTP sent to your email inbox to verify your email address."
+        },
+        {
+          "instruction": "Complete registration as prompted after email verification. The documented workflow directs you to the Login page after successful verification."
+        }
+      ]
+    },
+    {
+      "guide_id": "login",
+      "title": "Login",
+      "route": "/login",
+      "filename": "login.png",
+      "version": 1,
+      "instructions": [
+        {
+          "instruction": "On the Login page, enter the email address or username and password for your registered TradeX account."
+        },
+        {
+          "instruction": "Select Sign in to authenticate with your registered account credentials."
+        }
+      ]
+    }
+  ]
+}
